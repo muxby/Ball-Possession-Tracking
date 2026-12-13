@@ -1,4 +1,4 @@
-# Ball possession from automatic tracking — More than a Hack 2027, Phase 1
+# Ball possession from automatic tracking — More than a Hack 2027
 
 Per-frame `H` / `A` / `D` labels for the BAR–ATH match from the automatic tracking data (ATD) alone.
 A gradient-boosted frame classifier is trained **only on external data**: Metrica's three public sample
